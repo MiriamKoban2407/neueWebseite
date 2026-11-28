@@ -148,9 +148,21 @@ export const projects = [
     media: [
       {
         type: 'image',
-        src: 'https://images.pexels.com/photos/262047/pexels-photo-262047.jpeg?auto=compress&cs=tinysrgb&w=940',
-        alt: 'Restaurantbereich als Einblick in die Gastronomie',
-        title: 'Gastronomie',
+        src: '/images/Plachutta.jpg',
+        alt: 'Plachutta Restaurant',
+        title: 'Plachutta',
+      },
+      {
+        type: 'image',
+        src: '/images/In_Plachutta_Wollzeile.jpg',
+        alt: 'Innenbereich im Plachutta Wollzeile',
+        title: 'Plachutta Wollzeile Innenbereich',
+      },
+      {
+        type: 'image',
+        src: '/images/Plachutta_Wollzeile_38,_1010_Wien.jpg',
+        alt: 'Plachutta Wollzeile 38, 1010 Wien Außenansicht',
+        title: 'Plachutta Wollzeile 38',
       },
     ],
   },
@@ -180,9 +192,21 @@ export const projects = [
     media: [
       {
         type: 'image',
-        src: 'https://images.pexels.com/photos/574069/pexels-photo-574069.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-        alt: 'Person arbeitet an einem Laptop an einer Website',
-        title: 'Webentwicklung',
+        src: '/images/pexels-blur-1867746_1920.jpg',
+        alt: 'Abstracter Hintergrund für Website-Entwicklung',
+        title: 'Design & Blur',
+      },
+      {
+        type: 'image',
+        src: '/images/stux-color-samples-1984238.jpg',
+        alt: 'Farbproben und Design-Elemente',
+        title: 'Farbproben',
+      },
+      {
+        type: 'image',
+        src: '/images/jamesmarkosborne-code-1076536_1920.jpg',
+        alt: 'Code-Ansicht für Webentwicklung',
+        title: 'Code',
       },
     ],
   },
