@@ -62,9 +62,9 @@ export const projects = [
     media: [
       {
         type: 'image',
-        src: '/images/diplomarbeit.jpg',
-        alt: 'Einblick in die Diplomarbeit Die letzte Zuflucht',
-        title: 'Die letzte Zuflucht',
+        src: '/images/diplomarbeit_Titelblatt.png',
+        alt: 'Titelblatt der Diplomarbeit Die letzte Zuflucht',
+        title: 'Titelblatt',
       },
       {
         type: 'image',
@@ -101,12 +101,6 @@ export const projects = [
         src: '/images/diplomarbeit_Backendintegration3.png',
         alt: 'Weitere Ansicht der Backendintegration',
         title: 'Backendintegration 3',
-      },
-      {
-        type: 'image',
-        src: '/images/diplomarbeit_Titelblatt.png',
-        alt: 'Titelblatt der Diplomarbeit Die letzte Zuflucht',
-        title: 'Titelblatt',
       },
     ],
   },
