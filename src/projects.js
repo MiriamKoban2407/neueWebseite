@@ -120,9 +120,21 @@ export const projects = [
     media: [
       {
         type: 'image',
-        src: 'https://images.pexels.com/photos/7172650/pexels-photo-7172650.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-        alt: 'Arbeitsplatz mit Monitoren als Einblick in die Arbeit im IT-Bereich',
-        title: 'IT-Arbeitsplatz',
+        src: '/images/folder.png',
+        alt: 'Ordner-Ansicht bei Metamagix Praktikum',
+        title: 'Metamagix Folder',
+      },
+      {
+        type: 'image',
+        src: '/images/metamagix.png',
+        alt: 'Metamagix Einblick',
+        title: 'Metamagix',
+      },
+      {
+        type: 'image',
+        src: '/images/metamagix_logo.png',
+        alt: 'Metamagix Logo',
+        title: 'Metamagix Logo',
       },
     ],
   },
