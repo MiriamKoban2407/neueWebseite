@@ -1,7 +1,4 @@
-Hier ist deine aktualisierte `style.scss`-Datei. Ich habe direkt ganz oben den `html`-Block mit dem automatischen Scroll-Abstand (`scroll-padding-top`) ergänzt und den CSS-Code für die fixierte Navigation (`.site-header`) eingefügt, damit deine Navbar beim Scrollen oben festgehalten wird:
-
-```scss
-@import './theme';
+@import "./theme";
 
 // Globale Absicherung gegen horizontales Wackeln auf Smartphones & fixer Scroll-Abstand
 html {
@@ -442,5 +439,3 @@ iframe {
     padding: 32px 0;
   }
 }
-
-```
