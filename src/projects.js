@@ -10,12 +10,12 @@ export const projects = [
     media: [
       {
         type: 'instagram',
-        id: 'DdvblPmIz26',
+        id: 'Dd6qUFyhkcM',
         title: 'Die Presse – Instagram-Video 1',
       },
       {
         type: 'instagram',
-        id: 'Dd6qUFyhkcM',
+        id: 'DdvblPmIz26',
         title: 'Die Presse – Instagram-Video 2',
       },
       {
