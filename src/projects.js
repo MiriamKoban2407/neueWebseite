@@ -6,6 +6,7 @@ export const projects = [
     description:
       'Nach Abschluss der HTL hatte ich die Möglichkeit, in das Berufsfeld des Journalismus zu blicken. Bei meinem Praktikum in der Entwicklungsredaktion hatte ich nicht nur die Gelegenheit, meine technischen Kenntnisse anzuwenden, sondern durfte auch eigenständige Interviews führen, die auf den Social-Media-Kanälen von Die Presse veröffentlicht wurden.',
     skills: ['Interviewführung', 'Journalismus', 'Recherche', 'Social Media'],
+    mediaLayout: 'instagram-grid', // Optional, falls dein Frontend das für Styling nutzt
     media: [
       {
         type: 'instagram',
