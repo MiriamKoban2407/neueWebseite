@@ -1,5 +1,19 @@
 @import './theme';
 
+// Globale Absicherung gegen horizontales Wackeln auf Smartphones
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+  position: relative;
+}
+
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+
 @keyframes rise {
   from {
     opacity: 0;
@@ -34,10 +48,11 @@
   &__name {
     font-family: 'Raleway', $font-body;
     font-weight: 400;
-    font-size: clamp(4rem, 12vw, 9.5rem);
+    font-size: clamp(2.75rem, 12vw, 9.5rem);
     line-height: 0.95;
     margin: 0;
     letter-spacing: -0.02em;
+    overflow-wrap: break-word;
     animation: rise 0.9s ease 0.1s both;
   }
 
