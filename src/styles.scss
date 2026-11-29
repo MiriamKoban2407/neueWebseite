@@ -1,10 +1,18 @@
+Hier ist deine aktualisierte `style.scss`-Datei. Ich habe direkt ganz oben den `html`-Block mit dem automatischen Scroll-Abstand (`scroll-padding-top`) ergänzt und den CSS-Code für die fixierte Navigation (`.site-header`) eingefügt, damit deine Navbar beim Scrollen oben festgehalten wird:
+
+```scss
 @import './theme';
 
-// Globale Absicherung gegen horizontales Wackeln auf Smartphones
+// Globale Absicherung gegen horizontales Wackeln auf Smartphones & fixer Scroll-Abstand
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; // Verhindert, dass die fixierte Navbar Überschriften verdeckt
+}
+
 html,
 body {
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: clip; // Verhindert Wackeln, lässt aber position: sticky funktionieren
   position: relative;
 }
 
@@ -23,6 +31,15 @@ iframe {
     opacity: 1;
     transform: translateY(0);
   }
+}
+
+// Site Header (Fixierte Navbar beim Scrollen)
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: $teal-600; // Verhindert, dass der Inhalt beim Durchscrollen durchscheint
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
 }
 
 // Hero
@@ -247,7 +264,7 @@ iframe {
     margin: 0 0 12px;
   }
 
-&__title {
+  &__title {
     font-family: $font-display;
     font-weight: 400;
     font-size: clamp(1.3rem, 3vw, 2.25rem);
@@ -425,3 +442,5 @@ iframe {
     padding: 32px 0;
   }
 }
+
+```
